@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-10-31T16:00:00-04:00",
-  "asOfLabel": "2026年10月31日",
+  "lastUpdated": "2026-11-30T16:00:00-04:00",
+  "asOfLabel": "2026年11月30日",
   "dataSource": {
     "primary": "Fidelity Investments Canada fund pages",
     "url": "https://www.fidelity.ca",
-    "lastAutomatedUpdate": "2026-11-08T15:15:15.140Z",
+    "lastAutomatedUpdate": "2026-12-08T15:15:13.228Z",
     "updateMode": "NAS monthly cron; official Fidelity pages parsed from Standard period returns",
     "note": "Fund returns are historical standard period returns from Fidelity Canada fund pages. T5/T8 distribution rates are product distribution targets and are not investment return forecasts."
   },
@@ -15,13 +15,13 @@
       "mer": 2.23,
       "role": "加股成长",
       "color": "#EA580C",
-      "y1": 34.43,
-      "y3": 37.54,
-      "y5": 18.68,
+      "y1": 32.22,
+      "y3": 33,
+      "y5": 18.22,
       "source": {
         "primary": "Fidelity Investments Canada",
         "url": "https://www.fidelity.ca/en/products/funds/ucg/",
-        "asOf": "31-Oct-2026",
+        "asOf": "30-Nov-2026",
         "merAsOf": "31-May-2026"
       }
     },
@@ -31,13 +31,13 @@
       "mer": 2.22,
       "role": "全球精选",
       "color": "#3B82F6",
-      "y1": 4.41,
-      "y3": 23.6,
-      "y5": 12.75,
+      "y1": 6.23,
+      "y3": 21.83,
+      "y5": 12.31,
       "source": {
         "primary": "Fidelity Investments Canada",
         "url": "https://www.fidelity.ca/en/products/funds/ugg/",
-        "asOf": "31-Oct-2026",
+        "asOf": "30-Nov-2026",
         "merAsOf": "31-May-2026"
       }
     },
@@ -47,13 +47,13 @@
       "mer": 2.24,
       "role": "价值+成长",
       "color": "#C9A84C",
-      "y1": 9.56,
-      "y3": 19.55,
-      "y5": 11.75,
+      "y1": 10.34,
+      "y3": 18.01,
+      "y5": 11.79,
       "source": {
         "primary": "Fidelity Investments Canada",
         "url": "https://www.fidelity.ca/en/products/funds/ugq/",
-        "asOf": "31-Oct-2026",
+        "asOf": "30-Nov-2026",
         "merAsOf": "31-May-2026"
       }
     },
@@ -63,13 +63,13 @@
       "mer": 2.19,
       "role": "稳定器",
       "color": "#10B981",
-      "y1": 9.17,
-      "y3": 15.7,
-      "y5": 7.66,
+      "y1": 9.21,
+      "y3": 14.13,
+      "y5": 7.7,
       "source": {
         "primary": "Fidelity Investments Canada",
         "url": "https://www.fidelity.ca/en/products/funds/ugbp/",
-        "asOf": "31-Oct-2026",
+        "asOf": "30-Nov-2026",
         "merAsOf": "31-May-2026"
       }
     },
@@ -79,13 +79,13 @@
       "mer": 2.24,
       "role": "美股精选",
       "color": "#8B5CF6",
-      "y1": 8.87,
-      "y3": 23.97,
-      "y5": 11.82,
+      "y1": 7.81,
+      "y3": 20.3,
+      "y5": 10.63,
       "source": {
         "primary": "Fidelity Investments Canada",
         "url": "https://www.fidelity.ca/en/products/funds/uga/",
-        "asOf": "31-Oct-2026",
+        "asOf": "30-Nov-2026",
         "merAsOf": "31-May-2026"
       }
     },
@@ -95,13 +95,13 @@
       "mer": 2.23,
       "role": "创新主题",
       "color": "#EF4444",
-      "y1": 33.83,
-      "y3": 45.43,
-      "y5": 20.68,
+      "y1": 39.54,
+      "y3": 41.28,
+      "y5": 20.57,
       "source": {
         "primary": "Fidelity Investments Canada",
         "url": "https://www.fidelity.ca/en/products/funds/uet/",
-        "asOf": "31-Oct-2026",
+        "asOf": "30-Nov-2026",
         "merAsOf": "31-May-2026"
       }
     }
